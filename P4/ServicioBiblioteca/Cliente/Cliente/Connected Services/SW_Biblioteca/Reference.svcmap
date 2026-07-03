@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" ID="a258f6e8-a213-483d-837c-ea1a3730042a" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <GenerateTaskBasedAsynchronousMethod>true</GenerateTaskBasedAsynchronousMethod>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://localhost:8733/Design_Time_Addresses/ServicioBiblioteca/MiServicio/" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="item.disco" MetadataType="Disco" ID="8a58e5b7-af0d-4766-ba33-f09fb628073d" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/ServicioBiblioteca/MiServicio/?disco" />
+    <MetadataFile FileName="ServicioBiblioteca.wsdl" MetadataType="Wsdl" ID="b503797a-a1b5-42ce-8b70-a15821734056" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/ServicioBiblioteca/MiServicio/?wsdl" />
+    <MetadataFile FileName="item.xsd" MetadataType="Schema" ID="6fb9fa3f-7f17-4a3b-bf85-06f30f5272ef" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/ServicioBiblioteca/MiServicio/?xsd=xsd2" />
+    <MetadataFile FileName="item1.xsd" MetadataType="Schema" ID="0926b02a-87c6-43e3-bf49-e45451e4e4a5" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/ServicioBiblioteca/MiServicio/?xsd=xsd1" />
+    <MetadataFile FileName="item2.xsd" MetadataType="Schema" ID="75b920be-2c9e-4768-a6dd-598302357502" SourceId="1" SourceUrl="http://localhost:8733/Design_Time_Addresses/ServicioBiblioteca/MiServicio/?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

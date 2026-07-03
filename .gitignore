@@ -1,0 +1,25 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET / C#
+bin/
+obj/
+
+# Java
+build/
+dist/
+nbproject/private/
+*.class
+
+# C / C++ / RPC
+*.o
+GestorBiblioteca_client
+GestorBiblioteca_server
+
+# Archivos de SO
+.DS_Store
+Thumbs.db
