@@ -8,7 +8,7 @@ Este repositorio contiene el desarrollo de un **Sistema de Gestión de Bibliotec
 
 A lo largo de las prácticas, el mismo sistema se ha ido adaptando y reimplementando utilizando las siguientes tecnologías:
 
-- **C** y **Sun RPC** (Llamadas a Procedimientos Remotos)
+- **C** y **RPC** (usando `rpcgen`)
 - **Java** y **RMI** (Invocación Remota de Métodos)
 - **C#** y **.NET Remoting**
 - **C#** y **WCF** (Windows Communication Foundation / Web Services)
@@ -17,8 +17,8 @@ A lo largo de las prácticas, el mismo sistema se ha ido adaptando y reimplement
 
 ## 📂 Estructura del Repositorio
 
-### [Práctica 1: C & Sun RPC](./P1)
-Implementación inicial del sistema de biblioteca utilizando el lenguaje C y la tecnología clásica de llamadas a procedimientos remotos (Sun RPC). Incluye el desarrollo del cliente, el servidor y la definición de interfaces mediante archivos `.x`.
+### [Práctica 1: C & RPC (`rpcgen`)](./P1)
+Implementación inicial del sistema de biblioteca utilizando el lenguaje C y la herramienta `rpcgen`. Incluye el desarrollo del cliente, el servidor y la definición de interfaces mediante archivos `.x`.
 
 ### [Práctica 2: Java & RMI](./P2)
 Evolución del sistema utilizando el paradigma orientado a objetos. Se implementó en Java utilizando RMI (Remote Method Invocation), permitiendo la comunicación entre objetos distribuidos en la red de forma nativa en el ecosistema Java.
