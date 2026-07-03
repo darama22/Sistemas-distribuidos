@@ -43,5 +43,5 @@ Cada carpeta contiene su propio proyecto con la estructura requerida por el IDE 
 
 ## 👨‍💻 Autor
 
-Desarrollado como parte del currículum de la asignatura de Sistemas Distribuidos.
-¡Siéntete libre de explorar el código y ver la evolución tecnológica del mismo sistema a través de los años y paradigmas! 🌟
+Desarrollado como parte de la asignatura de Sistemas Distribuidos.
+
